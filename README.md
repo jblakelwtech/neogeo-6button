@@ -2,7 +2,7 @@
 
 A 6-button controller circuit for the Neo Geo that works with **every normal game as a standard 4-button stick**, and gives homebrew and patched games **two extra buttons** using one 74HCT157 chip and the console's OUT0 line.
 
-It is possible to padhack a Sega Saturn or Sega Genesis pad with the circuit to easily have 6 face buttons.
+It is possible to padhack a Sega Saturn or Sega Genesis pad with the circuit to easily have 6 face buttons, or you can make an arcade stick with a few components.
 
 ![How the bank switching works](docs/bankswitch.gif)
 
