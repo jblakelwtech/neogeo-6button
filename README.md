@@ -32,7 +32,7 @@ Normal games never touch OUT0, so they always see bank 0. A 6-button-aware game 
 
 ### Parts
 - 74HCT157 quad 2-input multiplexer (**use HCT, not HC**)
-- 9 × 10 kΩ resistors (1 for the S pull-up, 8 for the button inputs)
+- 7 × 10kΩ resistors (1 for the S pull-up, 6 for the button inputs)
 - 100 nF decoupling capacitor
 - 6 buttons + joystick (or a modified pad)
 - Neo Geo controller extension cable 
