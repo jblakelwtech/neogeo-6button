@@ -2,7 +2,7 @@
 
 A 6-button controller circuit for the Neo Geo that works with **every normal game as a standard 4-button stick**, and gives homebrew and patched games **two extra buttons** using one 74HCT157 chip and the console's OUT0 line.
 
-It is possible to padhack a Sega Saturn or Sega Genesis pad with the circuit to easily have 6 face buttons, or you can make an arcade stick with a few components.
+It is possible to padhack a Sega Saturn or Sega Genesis pad with the circuit to easily have 6 face buttons, or you can make an arcade stick with a few components.  Project is currently fully compatible with Teo Tormo's port of Street Fighter II: Championship edition for Neo Geo CD.  
 
 ![How the bank switching works](docs/bankswitch.gif)
 
@@ -94,7 +94,6 @@ Source is in [`software/stick6test/`](software/stick6test/) and builds with [ngd
 ## Tested on
 
 - Neo Geo CD (top-loader)
-- MiSTer Neo Geo core
 
 ## License
 
@@ -108,4 +107,4 @@ No BIOS, game ROMs or SNK artwork are included in this repository.
 ## Credits
 Hardware designed by Julian W. Blake
 
-Software support, and SF2 port by Teo Tormo
+Software support, and SF2 port by Teo Tormo (https://www.instagram.com/teotormo)
