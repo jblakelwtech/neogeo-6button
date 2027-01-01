@@ -105,6 +105,6 @@ No BIOS, game ROMs or SNK artwork are included in this repository.
 
 
 ## Credits
-Hardware designed by Julian W. Blake
+Hardware designed by Julian W. Blake (https://www.instagram.com/pnwtroniks)
 
 Software support, and SF2 port by Teo Tormo (https://www.instagram.com/teotormo)
