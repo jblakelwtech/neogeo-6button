@@ -102,7 +102,7 @@ Source is in [`software/stick6test/`](software/stick6test/) and builds with [ngd
 - Docs and images: CC BY 4.0
 
 No BIOS, game ROMs or SNK artwork are included in this repository.
-
+If you sell a product based off this project, please credit the project and link to this repo.
 
 ## Credits
 Hardware designed by Julian W. Blake (https://www.instagram.com/pnwtroniks)
