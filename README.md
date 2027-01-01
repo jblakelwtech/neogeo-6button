@@ -10,7 +10,7 @@ It is possible to padhack a Sega Saturn or Sega Genesis pad with the circuit to 
 
 ## Features
 
-- Plugs into a standard Neo Geo controller port (DB15): AES, Neo Geo CD and MiSTer
+- Plugs into a standard Neo Geo controller port (DB15): AES, MVS, and Neo Geo CD
 - 100% compatible: stock games see a normal A B C D stick
 - Two extra buttons (MK and HK) for games that ask for them
 - One cheap chip: 74HCT157, plus a few resistors and a capacitor.
